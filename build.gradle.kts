@@ -14,7 +14,7 @@ dependencies {
     implementation(libs.postgresql)
     implementation(libs.kotliquery)
 
-    implementation(project("matching"))
+    implementation(libs.inntektsmeldingKontrakt)
 
     testImplementation(libs.tbdLibs.rapidsAndRiversTest)
     testImplementation(libs.tbdLibs.postgresTestdatabaser)
