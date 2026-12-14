@@ -1,7 +1,7 @@
 [versions]
 flyway = "13.13.0"
 tbdLibs = "20261213.0952"
-sykepengerGradlePlugins = "20261213.1315"
+sykepengerGradlePlugins = "20261213.1900"
 
 [libraries]
 flyway-database-postgresql = { module = "org.flywaydb:flyway-database-postgresql", version.ref = "flyway" }
